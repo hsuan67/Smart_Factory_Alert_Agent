@@ -8,7 +8,7 @@
 - **決策方式**：預設由程式固定流程呼叫工具；`--agentic` 可改由**本地 Ollama LLM（qwen2.5:7b）自己決定**工具呼叫順序（真・agentic tool-calling）
 - **成效驗證**：以資料的 `label` 欄位為 ground truth 計算 Accuracy / Precision / Recall
 
-> **版本演進**：v1 單一程式直接呼叫 → v2 以 **MCP** 拆成 Client/Server（工具能力與決策分離）→ v3 引入本地 **Ollama（qwen2.5:7b）** 當「決策腦」，讓 LLM 自主決定工具呼叫順序。完整脈絡見 [技術報告](report/technical_report_v3.html)，架構細節見 [ARCHITECTURE.md](ARCHITECTURE.md)。
+> **版本演進**：v1 單一程式直接呼叫 → v2 以 **MCP** 拆成 Client/Server（工具能力與決策分離）→ v3 引入本地 **Ollama（qwen2.5:7b）** 當「決策腦」，讓 LLM 自主決定工具呼叫順序。完整脈絡見 [技術報告](report/technical_report_v3.html)。
 
 ---
 
